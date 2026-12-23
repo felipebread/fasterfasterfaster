@@ -1,0 +1,8 @@
+/build/
+/tools/
+/dist/
+*.log
+*.asi
+*.dll
+*.exe
+/release/
